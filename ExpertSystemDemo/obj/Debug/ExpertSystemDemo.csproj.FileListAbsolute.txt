@@ -1,0 +1,15 @@
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\bin\Debug\ExpertSystemDemo.exe.config
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\bin\Debug\ExpertSystemDemo.exe
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\bin\Debug\ExpertSystemDemo.pdb
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.csproj.AssemblyReference.cache
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmEducation.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmEmployment.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmFinal.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmIncome.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmMain.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.frmReferences.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.Properties.Resources.resources
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.csproj.GenerateResource.cache
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.csproj.CoreCompileInputs.cache
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.exe
+D:\visual c#\ExpertSystemDemo\ExpertSystemDemo\obj\Debug\ExpertSystemDemo.pdb
